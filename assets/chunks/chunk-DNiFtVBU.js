@@ -1,1 +1,0 @@
-import{r as s,j as a}from"./chunk-CAsUEDLq.js";const t=s.forwardRef((e,r)=>a.jsx("body",{...e,ref:r}));t.displayName="Body";const d="ul",f="ol",i=s.forwardRef(({ordered:e=!1,...r},o)=>s.createElement(e?f:d,{...r,ref:o}));i.displayName="List";const l=s.forwardRef(({children:e,...r},o)=>a.jsx("li",{...r,ref:o,children:e}));l.displayName="ListItem";export{i as d,t as f,l as i};
